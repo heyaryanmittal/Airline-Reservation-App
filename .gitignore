@@ -1,0 +1,12 @@
+db.properties
+out/
+*.jar
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+*.env
+target/
+build/
+*.class
